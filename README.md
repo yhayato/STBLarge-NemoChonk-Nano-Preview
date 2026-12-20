@@ -14,7 +14,13 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-green" alt="License: AGPL-3.0"></a>
 </p>
 
-<p align="center"><sub><b>English</b>&ensp;·&ensp;<a href="README.zh-CN.md">简体中文</a></sub></p>
+<p align="center"><sub><b>English</b>&ensp;·&ensp;<a href="README.zh-CN.md">简体中文</a>&ensp;·&ensp;<a href="README.ja.md">日本語</a></sub></p>
+
+<!-- Fork notice; Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> -->
+> **This is a fork** of [STBLarge](https://github.com/joyzhang14-14/STBLarge) that adds a Japanese translation of this page
+> ([README.ja.md](README.ja.md)) and of [docs/nemochonk.md](docs/nemochonk.md). The engine's code is upstream's as it is;
+> [FORK.md](FORK.md) says what differs. It is not affiliated with or endorsed by upstream's author or by Mistral AI. Below
+> this notice the page is upstream's README as it is: its first person, results, plans and contact are upstream's author's.
 
 **Single NVIDIA DGX Spark • 131 GB memory • single stream • cold start**
 

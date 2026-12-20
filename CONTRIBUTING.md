@@ -1,5 +1,14 @@
 # Contributing
 
+<!-- Fork notice; Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> -->
+> **This file is upstream STBLarge's contribution guide** ([joyzhang14-14/STBLarge](https://github.com/joyzhang14-14/STBLarge)),
+> kept here unchanged below this note. Its rules, its "we" and its pull-request process are upstream's: changes to the
+> engine go to upstream, under these rules. This fork adds only documentation ([FORK.md](FORK.md)).
+>
+> **このファイルは upstream の STBLarge の貢献ガイドです**([joyzhang14-14/STBLarge](https://github.com/joyzhang14-14/STBLarge))。
+> この注記より下は upstream のまま変えていません。規約、文中の「we」、プルリクエストの手順は upstream のものです。エンジンへの
+> 変更は、この規約に従って upstream へ送ってください。このフォークが加えているのは文書だけです([FORK.ja.md](FORK.ja.md))。
+
 Thanks for your interest in contributing to STBLarge! Bug fixes, new models, support for other hardware, and documentation improvements are all very welcome. If you are unsure about a bigger idea, feel free to open an issue first to talk about it.
 
 The engine is worth using only if its output and its measured speed can be trusted, on any machine and for any supported model. To keep that true, every change follows a few ground rules by default. You don't need to learn every rule at once. Read the part that fits your change, and we can sort out the rest in the pull request.

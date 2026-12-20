@@ -14,7 +14,12 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-AGPL--3.0-green" alt="许可证：AGPL-3.0"></a>
 </p>
 
-<p align="center"><sub><a href="README.md">English</a>&ensp;·&ensp;<b>简体中文</b></sub></p>
+<p align="center"><sub><a href="README.md">English</a>&ensp;·&ensp;<b>简体中文</b>&ensp;·&ensp;<a href="README.ja.md">日本語</a></sub></p>
+
+<!-- Fork notice; Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> -->
+> **这是 [STBLarge](https://github.com/joyzhang14-14/STBLarge) 的一个分支(fork)**,增加了本页面和 [docs/nemochonk.md](docs/nemochonk.md)
+> 的日语翻译。引擎代码与上游完全相同;与上游的区别见 [FORK.md](FORK.md)。本分支与上游作者及 Mistral AI 无关,也未获其认可。
+> 本说明以下的内容为上游 README 原文:其中的第一人称、结果、计划和联系方式均属于上游作者。
 
 **单台 NVIDIA DGX Spark • 131 GB 内存 • 单流 • 冷启动**
 
